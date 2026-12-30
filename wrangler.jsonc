@@ -6,7 +6,9 @@
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
   "observability": {
-    "enabled": true
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": false },
+    "traces": { "enabled": false }
   },
   // Per-request CPU ceiling (Workers Paid). Caps worst-case compute per request
   // so a runaway invocation can't rack up CPU-time cost — it's killed instead.

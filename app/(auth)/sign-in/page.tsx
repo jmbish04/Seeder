@@ -83,7 +83,8 @@ export default async function SignInPage({ searchParams }: SignInPageProps) {
     <main className="flex min-h-dvh items-center justify-center px-4 py-8 sm:px-6 lg:px-10">
       <SignInPanel
         hasGoogleAuth={serverEnv.hasGoogleAuth}
-        ownerEmail={serverEnv.ownerEmail}
+        // Props reach the browser, so send this only for the first-owner form.
+        ownerEmail={allowFirstOwner ? serverEnv.ownerEmail : ""}
         allowFirstOwner={allowFirstOwner}
         invite={invitePreview}
         systemName={settings.systemName}
