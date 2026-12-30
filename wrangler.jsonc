@@ -5,6 +5,8 @@
   "compatibility_date": "2026-07-27",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
+  // No per-version addresses. Omitted, a deploy can turn them on again.
+  "preview_urls": false,
   "observability": {
     "enabled": true,
     "logs": { "enabled": true, "invocation_logs": false },
