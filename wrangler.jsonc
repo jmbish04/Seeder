@@ -5,8 +5,12 @@
   "compatibility_date": "2026-07-27",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
+  // No per-version addresses. Omitted, a deploy can turn them on again.
+  "preview_urls": false,
   "observability": {
-    "enabled": true
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": false },
+    "traces": { "enabled": false }
   },
   // Per-request CPU ceiling (Workers Paid). Caps worst-case compute per request
   // so a runaway invocation can't rack up CPU-time cost — it's killed instead.
